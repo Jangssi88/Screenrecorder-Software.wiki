@@ -1,0 +1,1 @@
+[How to Record CyberPunk 2077 on Windows Computer with No Lag](https://echoshare.co/record-cyberpunk-2077-on-windows-with-no-lag/)
